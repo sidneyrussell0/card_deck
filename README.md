@@ -43,6 +43,13 @@ start index.html (Windows)
 ![App Screenshot](images/CardDeck_Screenshot.jpg)
 
 ---
+## In progress features...
+- Two draw buttons for a second user
+- Blackjack game play
+- Win or Lose alert
+- Re-draw button
+
+---
 
 ## License
 This project is open-source under the MIT [License](License).
