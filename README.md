@@ -36,3 +36,12 @@ cd card-deck
 open index.html (Mac)
 # or
 start index.html (Windows)
+
+---
+
+## Preview
+
+---
+
+## License
+This project is open-source under the MIT [License](License).
