@@ -41,3 +41,24 @@ function renderDeck() {
     deckContainer.appendChild(back);
 }
 
+// Render a drawn card
+function renderCard(card, container) {
+    const cardEl = document.createElement('div');
+    cardEl.classList.add('card');
+    cardEl.innerHTML = `
+    <div class='card-inner'>
+        <div class='card-front'>${card.value} ${card.suit}</div>
+        <div class='card-back'></div>
+    </div>
+`;
+cardEl.addEventListener('click', () => {
+    cardEl.classList.toggle('flipped');
+});
+container.appendChild(cardEl);
+}
+
+// Initialize
+buildDeck();
+
+shuffleBtn.addEventListener('click', shuffle);
+drawBtn.addEventListener('click', drawCard);
