@@ -24,3 +24,11 @@ function shuffle() {
     renderDeck();
 }
 
+// Draw a card
+function drawCard() {
+    if (deck.length === 0) return alert('Deck is empty!');
+    const card = deck.pop();
+    renderDeck();
+    renderCard(card, handContainer);
+}
+
