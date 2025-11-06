@@ -39,12 +39,15 @@ body {
 }
 
 .controls button {
+    height: 50px;
+    width: 100px;
     background: #222;
     color: #fff;
     border: none;
-    border-radius: 8px;
+    border-radius: 3px;
     cursor: pointer;
     transition: background 0.3s;
+    font-size: 17px;
 }
 
 .controls button:hover {
