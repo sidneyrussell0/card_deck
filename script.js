@@ -2,3 +2,19 @@ const suits = ['♠', '♥', '♦', '♣'];
 const values = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
 let deck = [];
 
+const deckContainer = document.getElementById('deck');
+const handContainer = document.getElementById('hand');
+const drawBtn = document.getElementById('drawBtn');
+const shuffleBtn = document.getElementById('shuffleBtn');
+
+// Build a deck
+function buildDeck() {
+    deck = [];
+    for (let suit of suits) {
+        for (let value of values) {
+            deck.push({ suit, value });
+        }
+    }
+    renderDeck();
+}
+
