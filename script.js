@@ -32,3 +32,12 @@ function drawCard() {
     renderCard(card, handContainer);
 }
 
+// Render the deck visually
+function renderDeck() {
+    deckContainer.innerHTML = '';
+    const back = document.createElement('div');
+    back.classList.add('card');
+    back.innerHTML = `<div class='card-inner'><div class='card-front'></div><div class='card-back'>Deck (${deck.length})</div></div>`;
+    deckContainer.appendChild(back);
+}
+
