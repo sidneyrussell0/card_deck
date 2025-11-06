@@ -40,6 +40,7 @@ start index.html (Windows)
 ---
 
 ## Preview
+![App Screenshot](images/CardDeck_Screenshot.jpg)
 
 ---
 
