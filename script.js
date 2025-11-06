@@ -18,3 +18,9 @@ function buildDeck() {
     renderDeck();
 }
 
+// Shuffle deck
+function shuffle() {
+    deck.sort(() => Math.random() - 0.5);
+    renderDeck();
+}
+
