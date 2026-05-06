@@ -3,19 +3,48 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Interactive Card Deck</title>
+        <title>Blackjack</title>
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
-        <div class="container">
-            <h1>Interactive Card Deck</h1>
-            <div class="deck" id="deck"></div>
+        <main class="table">
+            <header class="table-header">
+                <div>
+                    <p class="eyebrow">Single Deck Blackjack</p>
+                    <h1>Blackjack</h1>
+                </div>
+                <div class="deck" id="deck"></div>
+            </header>
+
+            <section class="status-panel" aria-live="polite">
+                <p id="message">Press Deal to start a round.</p>
+            </section>
+
+            <section class="play-area">
+                <div class="hand-panel dealer-panel">
+                    <div class="hand-heading">
+                        <h2>Dealer</h2>
+                        <span id="dealerScore">Score: -</span>
+                    </div>
+                    <div class="hand" id="dealerHand"></div>
+                </div>
+
+                <div class="hand-panel player-panel">
+                    <div class="hand-heading">
+                        <h2>Player</h2>
+                        <span id="playerScore">Score: -</span>
+                    </div>
+                    <div class="hand" id="playerHand"></div>
+                </div>
+            </section>
+
             <div class="controls">
-                <button id="shuffleBtn">Shuffle</button>
-                <button id="drawBtn">Draw Card</button>
+                <button id="dealBtn">Deal</button>
+                <button id="hitBtn" disabled>Hit</button>
+                <button id="standBtn" disabled>Stand</button>
             </div>
-            <div class="hand" id="hand"></div>
-        </div>
+        </main>
+
         <script src="script.js"></script>
     </body>
 </html>
